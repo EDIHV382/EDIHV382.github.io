@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "id": "taskflow",
+      "nombre": "TaskFlow — Full-Stack Task Manager",
+      "descripcion": "Aplicación full-stack de gestión de tareas con autenticación JWT, Kanban board drag & drop, filtros por estado/prioridad, dark mode y arquitectura serverless desplegada en Vercel con PostgreSQL.",
+      "icon": "📋",
+      "tecnologias": ["React 18", "TypeScript", "Vite", "TailwindCSS", "Zustand", "Vercel Functions", "Prisma", "PostgreSQL", "JWT"],
+      "github": "https://github.com/EDIHV382/taskflow",
+      "demo": "https://taskflow-ruby-three.vercel.app/",
+      "estado": "completed",
+      "orden": 1
+    },
+    {
+      "id": "vue-calendar-reservations",
+      "nombre": "Vue Calendar Reservations",
+      "descripcion": "SPA para gestión de reservas y citas con calendario interactivo, selección de franjas horarias en tiempo real y formulario de confirmación. Arquitectura basada en componentes reutilizables con Vue.js y Pinia.",
+      "icon": "📅",
+      "tecnologias": ["Vue.js", "Vue Router", "Pinia", "Vuetify", "Netlify"],
+      "github": "https://github.com/EDIHV382/vue-calendar-reservations",
+      "demo": "https://vue-calendar-reservation.netlify.app/",
+      "estado": "completed",
+      "orden": 2
+    },
+    {
+      "id": "proximo-proyecto",
+      "nombre": "Próximo Proyecto",
+      "descripcion": "Nuevo proyecto en construcción. Pronto encontrarás aquí más demostraciones de mis capacidades con las tecnologías más modernas del ecosistema web.",
+      "icon": "🚀",
+      "tecnologias": ["React", "TypeScript", "Node.js"],
+      "github": "",
+      "demo": "",
+      "estado": "coming-soon",
+      "orden": 3
+    }
+  ]
+}
