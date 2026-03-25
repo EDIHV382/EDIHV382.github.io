@@ -23,6 +23,17 @@
       "orden": 2
     },
     {
+      "id": "shopflow",
+      "nombre": "ShopFlow — E-commerce Completo",
+      "descripcion": "Plataforma de e-commerce con Nuxt.js 3 y Vercel Serverless Functions. Incluye carrito persistente, pagos con Stripe, panel de administración, Neon PostgreSQL y diseño dark mode con TailwindCSS.",
+      "icon": "🛍️",
+      "tecnologias": ["Nuxt.js 3", "Vue 3", "TypeScript", "TailwindCSS", "Node.js", "Neon PostgreSQL", "Stripe", "Pinia"],
+      "github": "https://github.com/EDIHV382/ShopFlow",
+      "demo": "https://shopflow-demo-2026.vercel.app/",
+      "estado": "completed",
+      "orden": 3
+    },
+    {
       "id": "proximo-proyecto",
       "nombre": "Próximo Proyecto",
       "descripcion": "Nuevo proyecto en construcción. Pronto encontrarás aquí más demostraciones de mis capacidades con las tecnologías más modernas del ecosistema web.",
@@ -31,7 +42,7 @@
       "github": "",
       "demo": "",
       "estado": "coming-soon",
-      "orden": 3
+      "orden": 4
     }
   ]
 }
